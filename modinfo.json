@@ -29,9 +29,9 @@
         ]
 	},
 	"context": "server",
-	"date": "2026-09-10",
-	"build": "124644",
-	"version": "0.16.1",
+	"date": "2026-12-15",
+	"build": "124731",
+	"version": "0.16.2",
 	"dependencies": [
 		"pa.mla.unit.addon.companion"
 	],
