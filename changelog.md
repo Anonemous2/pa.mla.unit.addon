@@ -1,6 +1,6 @@
 # Second Wave Companion Changelog
 
-## Unreleased
+## 1.2.0
 - Now ships the animations, particle effects, strategic icons, and build-bar icons that used to be in the server mod, so modded lobbies join faster.
 - Icon files are smaller (metadata stripped, pixels unchanged).
 

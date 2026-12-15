@@ -18,9 +18,9 @@
 	],
 	"scenes": {},
 	"context": "client",
-	"date": "2026-08-31",
-	"build": "124644",
-	"version": "1.1.12",
+	"date": "2026-12-15",
+	"build": "124731",
+	"version": "1.2.0",
 	"dependencies": ["pa.mla.unit.addon"],
 	"hidden": true
 }
